@@ -16,8 +16,9 @@ under its IFRA category-4 cap (51st Amendment dataset): safranal
 a +0.01 g scale error), jasmine grandiflorum absolute 0.37% (cap
 0.46% conservative lot certificate), Amberwood F 1.1% (cap 1.5%),
 cedarwood Virginia 1.2% (cap 3.75%), Iso E Super 3.1% (cap 20%).
-The saffron spine is two-layer: safranal plus Safraleine (0.033%
-finished, no IFRA category-4 restriction), so the opening gains
+The saffron spine is two-layer: safranal plus Safraleine (0.100%
+finished, 0.50% of concentrate — mid Givaudan 0.1-3% use level,
+no IFRA category-4 restriction), so the opening gains
 saffron-leather body while safranal stays under its cap. The
 oakmoss note is Veramoss 0.7% (no IFRA restriction, atranol-free
 per SDS); natural oakmoss (cap 0.10%) is omitted. Trace actives
@@ -34,10 +35,10 @@ REQUIRED = ["saffron", "jasmine", "amberwood", "ambergris", "fir",
             "macerat", "20%", "patch", "flammable", "store"]
 # material -> (active g, weighed g, stock % or None)
 FORMULA = {
-    "Hedione": (1.14, 1.14, None),
+    "Hedione": (1.13, 1.13, None),
     "Jasmine absolute": (0.055, 0.55, 10),
     "Safranal": (0.0012, 0.12, 1),
-    "Safraleine": (0.005, 0.50, 1),
+    "Safraleine": (0.015, 1.50, 1),
     "Iso E Super": (0.47, 0.47, None),
     "Amberwood F": (0.16, 0.16, None),
     "Ambroxan": (0.76, 0.76, None),
@@ -89,12 +90,14 @@ def entry_text() -> str:
     if missing:
         raise SystemExit(f"entry lost required brief content: {missing}")
     verify_formula()
-    for fragment in ("3.00g actives", "=15g", "0.008/0.012",
-                     "0.37/0.46", "1.1/1.5", "Veramoss0.7+Safraleine.03",
-                     "Top40% actives", "Heart21%", "Base39%", "Hedione classic",
+    for fragment in ("3.00g actives(.01g)", "=15g", ".008/.012",
+                     ".37/.46", "1.1/1.5", "cedar1.2/3.75",
+                     "Veramoss0.7+Safraleine.10", "(oakmoss)", "(sugar)",
+                     "Top40%:", "Heart21%", "Base39%", "Hedione classic",
                      "grandifl.", "decant30ml+3g alc/15g=16.7%", "clear cool",
-                     "Safraleine1%.50g", "crystals?warm+refilter",
-                     "lot lower?max=cap%×15÷stock%"):
+                     "Safraleine1%1.5g", "safranal+Safraleine last",
+                     "coolest/AC22C", "crystals?warm,filter",
+                     "lot<cap?max=cap×15÷stock%"):
         if fragment not in text:
             raise SystemExit(f"entry lost its exact math ({fragment})")
     return text
