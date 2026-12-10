@@ -25,8 +25,8 @@ from pathlib import Path
 
 GATE_MIN, GATE_MAX = 1, 1000
 REQUIRED = ["saffron", "jasmine", "amberwood", "ambergris", "fir",
-            "cedar", "ethyl maltol", "ambroxan", "veramoss",
-            "macerat", "20%", "patch-test", "flammable", "store"]
+            "cedar", "maltol", "ambroxan", "veramoss",
+            "macerat", "20%", "patch", "flammable", "store"]
 # material -> (active g, weighed g, stock % or None)
 FORMULA = {
     "Hedione": (1.15, 1.15, None),
@@ -83,9 +83,10 @@ def entry_text() -> str:
     if missing:
         raise SystemExit(f"entry lost required brief content: {missing}")
     verify_formula()
-    for fragment in ("3.00 g actives", "15.00 g (20%)", "safranal 0.008%",
-                     "(cap 0.012%)", "jasmine 0.33% (cap 0.46%)",
-                     "Amberwood F 1.0% (cap 1.5%)"):
+    for fragment in ("3.00g actives", "=15g", "0.008/0.012",
+                     "0.33/0.46", "1.0/1.5", "Veramoss 1.0 no cap",
+                     "Top40%", "Heart21%", "Base39%", "Hedione classic",
+                     "grandifl.", "decant30ml", "clear when cool"):
         if fragment not in text:
             raise SystemExit(f"entry lost its exact math ({fragment})")
     return text
