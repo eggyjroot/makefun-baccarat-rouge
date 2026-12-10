@@ -12,7 +12,7 @@ Formula logic (gram-exact): 3.00 g aromatics weighed on a 0.01 g
 scale, architecture top 40 / heart 21 / base 39 by active weight,
 diluted to 15.00 g = 20% EDP. Every restricted material finishes
 under its IFRA category-4 cap (51st Amendment dataset): safranal
-0.008% (cap 0.012%), jasmine grandiflorum absolute 0.33% (cap
+0.009% (cap 0.012%), jasmine grandiflorum absolute 0.33% (cap
 0.46% conservative lot certificate), Amberwood F 1.0% (cap 1.5%),
 cedarwood Virginia 1.2% (cap 3.75%), Iso E Super 3.2% (cap 20%).
 The oakmoss note is Veramoss (no IFRA restriction); natural
@@ -31,12 +31,12 @@ REQUIRED = ["saffron", "jasmine", "amberwood", "ambergris", "fir",
 FORMULA = {
     "Hedione": (1.15, 1.15, None),
     "Jasmine absolute": (0.05, 0.50, 10),
-    "Safranal": (0.0012, 0.12, 1),
+    "Safranal": (0.0014, 0.14, 1),
     "Iso E Super": (0.48, 0.48, None),
     "Amberwood F": (0.15, 0.15, None),
-    "Ambroxan": (0.71, 0.71, None),
+    "Ambroxan": (0.74, 0.74, None),
     "Cedarwood Virginia": (0.18, 0.18, None),
-    "Veramoss": (0.15, 0.15, None),
+    "Veramoss": (0.12, 0.12, None),
     "Ethyl Maltol": (0.07, 0.70, 10),
     "Fir balsam absolute": (0.06, 0.60, 10),
 }
@@ -83,8 +83,8 @@ def entry_text() -> str:
     if missing:
         raise SystemExit(f"entry lost required brief content: {missing}")
     verify_formula()
-    for fragment in ("3.00g actives", "=15g", "0.008/0.012",
-                     "0.33/0.46", "1.0/1.5", "Veramoss 1.0 no cap",
+    for fragment in ("3.00g actives", "=15g", "0.009/0.012",
+                     "0.33/0.46", "1.0/1.5", "Veramoss 0.8 no cap",
                      "Top40%", "Heart21%", "Base39%", "Hedione classic",
                      "grandifl.", "decant30ml", "clear when cool"):
         if fragment not in text:
