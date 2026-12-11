@@ -7,9 +7,9 @@
 An original inspired-by DIY recipe that rebuilds the Baccarat Rouge 540
 scent at home from its public notes: saffron and jasmine on top,
 amberwood and ambergris in the heart, fir balsam, cedar, sugar cane,
-ambroxan and oakmoss in the base — gram-exact proportions, mixing
-order, two-stage maceration, dilution to 20% EDP, and IFRA-checked
-safety notes.
+ambroxan and oakmoss in the base — millilitre-and-pipette proportions,
+mixing order, three-week maceration, dilution to about 20% EDP, and
+patch-test safety notes.
 
 ## Run it
 
