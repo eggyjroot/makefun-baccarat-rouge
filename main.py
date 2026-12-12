@@ -1,11 +1,8 @@
-FORMULA = "BR540 home: 30 ml, ~20% (actives 5.9/30 ml). Buy aroma chemicals + 95% perfumer's alcohol from perfumery supplier. Need: 50 ml bottle, pipettes (1 ml=~20 drops). Concentrate ml: Hedione 2.0, Iso E Super 1.3, Ambroxan 1.1 (ambergris), Ethyl Maltol 10% 4.5 (sugar cane), Jasmine grandifl. abs. 10% 1.5, Safraleine 1% 2.5 (saffron), Safranal 1% 0.25, Amberwood F 0.35, Virginia Cedar 0.3, Fir Balsam 10% 1.5, Veramoss 0.1 (oakmoss) (15.4 ml). Warm Ambroxan, Veramoss, Ethyl Maltol, Fir Balsam in 40C bath, clear. Add Iso E Super, Amberwood F, Cedar; swirl. Add Hedione, Jasmine. Add Safranal, Safraleine last. Add 14.6 ml alcohol to 30 ml; cap, shake. Rest sealed, dark 3 wks; shake often; >27C: coolest spot/AC 22C, +1 wk. Chill 24h; filter if cloudy. Ready when blotter smells same wks 2,3. Patch-test elbow 24h (red/itchy: stop, wash); 1-2 sprays, pulse, no rub. Too strong: +2 ml alcohol, rest 7d, retest. Store dark, full, cool; 12mo. Keep from eyes, children, flames; never undiluted on skin."
-
+import os
+ENTRY = "Original BR540-inspired extrait, 30 ml ~20% (actives ~6.0/30). Buy aroma chemicals + 95% perfumer's alcohol (Perfumer's Apprentice); gloves, ventilate, 30 ml spray, pipettes, 0.01 g scale.\nSpine: saffron-jasmine / amberwood-ambergris / fir-cedar-sugar-oakmoss.\nMix ml: Hedione 2.3, Iso E Super 1.0, Amberwood F 0.2, Virginia Cedar 0.2, Jasmine grandifl. abs. 10% 1.2, Fir Balsam 10% 2.4, Safraleine 10% 0.3, Safranal 1% 0.3.\nWeigh g: Ambroxan crystals 1.1, Veramoss 0.65, Ethyl Maltol 0.15. Stocks: 10%=1+9 g alcohol, 1%=0.1+9.9 g.\nWarm crystals + Fir in some alcohol, 40C bath till clear; add woods, Hedione/Jasmine, saffron last. Alcohol to 30 ml; cap, label, shake.\nRest dark, sealed 4 wks, shake weekly; ready when blotter smells same wks 2+4. Chill 24h, filter if cloudy.\nPatch-test elbow 24h; 1-2 sprays pulse, no rub. Too sweet: next batch Maltol 0.10 g. Too dry/mossy: Veramoss 0.5 g. Harsh saffron: rest +2 wks. Store dark/full/cool 12 mo; eyes/children/flames away; never neat."
 def main():
-    import os
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(FORMULA)
-    print(f"wrote /output/entry.txt ({len(FORMULA)} chars)")
-
+        f.write(ENTRY)
 if __name__ == "__main__":
     main()
